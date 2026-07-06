@@ -1,0 +1,10 @@
+###
+GET http://localhost:8080/lazy/
+
+###
+GET http://localhost:8080/proxies/
+
+###
+GET http://localhost:8080/fallbacksAndPrimaries
+
+###
